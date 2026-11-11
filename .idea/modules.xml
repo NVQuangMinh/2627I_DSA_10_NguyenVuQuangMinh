@@ -3,6 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/2627I_DSA_10_NguyenVuQuangMinh.iml" filepath="$PROJECT_DIR$/.idea/2627I_DSA_10_NguyenVuQuangMinh.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapLapTrinh/BST_Insertion/BST_Insertion.iml" filepath="$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapLapTrinh/BST_Insertion/BST_Insertion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapLapTrinh/BST_LowestCommonAncestor/BST_LowestCommonAncestor.iml" filepath="$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapLapTrinh/BST_LowestCommonAncestor/BST_LowestCommonAncestor.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/BTLapTrinh.iml" filepath="$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/BTLapTrinh.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week2/BTLyThuyet/BTLyThuyet.iml" filepath="$PROJECT_DIR$/Week2/BTLyThuyet/BTLyThuyet.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week4/BTTaiLop/BTTaiLop.iml" filepath="$PROJECT_DIR$/Week4/BTTaiLop/BTTaiLop.iml" />
@@ -10,6 +12,7 @@
       <module fileurl="file://$PROJECT_DIR$/Week2/DoPhucTapThuatToan/Bai1_4_5/Bai1_4_5.iml" filepath="$PROJECT_DIR$/Week2/DoPhucTapThuatToan/Bai1_4_5/Bai1_4_5.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week3/BaiTapVeNha/BaiTapVeNha.iml" filepath="$PROJECT_DIR$/Week3/BaiTapVeNha/BaiTapVeNha.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/BalancedBrackets/BalancedBrackets.iml" filepath="$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/BalancedBrackets/BalancedBrackets.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BaoCao/BaoCao.iml" filepath="$PROJECT_DIR$/BaoCao/BaoCao.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/CorrectnessInvariant/CorrectnessInvariant.iml" filepath="$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/CorrectnessInvariant/CorrectnessInvariant.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/CountingSort1/CountingSort1.iml" filepath="$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/CountingSort1/CountingSort1.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week2/DoPhucTapThuatToan/DoPhucTapThuatToan.iml" filepath="$PROJECT_DIR$/Week2/DoPhucTapThuatToan/DoPhucTapThuatToan.iml" />
@@ -18,10 +21,13 @@
       <module fileurl="file://$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/InsertionSort-Part1/InsertionSort-Part1.iml" filepath="$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/InsertionSort-Part1/InsertionSort-Part1.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/InsertionSort-Part2/InsertionSort-Part2.iml" filepath="$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/InsertionSort-Part2/InsertionSort-Part2.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/IntroToTutorialChallenges/IntroToTutorialChallenges.iml" filepath="$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/IntroToTutorialChallenges/IntroToTutorialChallenges.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapLapTrinh/IsThisABST/IsThisABST.iml" filepath="$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapLapTrinh/IsThisABST/IsThisABST.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/JavaSort/JavaSort.iml" filepath="$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/JavaSort/JavaSort.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/QueueUsingTwoStacks/QueueUsingTwoStacks.iml" filepath="$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/QueueUsingTwoStacks/QueueUsingTwoStacks.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/QuickSort1_Partition/QuickSort1_Partition.iml" filepath="$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/QuickSort1_Partition/QuickSort1_Partition.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/QuickSort_In-place/QuickSort_In-place.iml" filepath="$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/QuickSort_In-place/QuickSort_In-place.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Research/Research.iml" filepath="$PROJECT_DIR$/Research/Research.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapLapTrinh/SelfBalancingTree/SelfBalancingTree.iml" filepath="$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapLapTrinh/SelfBalancingTree/SelfBalancingTree.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/SimpleTextEditor/SimpleTextEditor.iml" filepath="$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/SimpleTextEditor/SimpleTextEditor.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week3/TaiLop/TaiLop.iml" filepath="$PROJECT_DIR$/Week3/TaiLop/TaiLop.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week1/Week1.iml" filepath="$PROJECT_DIR$/Week1/Week1.iml" />
@@ -34,6 +40,9 @@
       <module fileurl="file://$PROJECT_DIR$/Week6/Week6.iml" filepath="$PROJECT_DIR$/Week6/Week6.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/Week6_BTLapTrinh.iml" filepath="$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/Week6_BTLapTrinh.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BaiTapVeNha.iml" filepath="$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BaiTapVeNha.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week9/Week9.iml" filepath="$PROJECT_DIR$/Week9/Week9.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapLapTrinh/Week9_BaiTapLapTrinh.iml" filepath="$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapLapTrinh/Week9_BaiTapLapTrinh.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapVeNha.iml" filepath="$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapVeNha.iml" />
     </modules>
   </component>
 </project>
