@@ -18,11 +18,14 @@
       <module fileurl="file://$PROJECT_DIR$/Week2/DoPhucTapThuatToan/DoPhucTapThuatToan.iml" filepath="$PROJECT_DIR$/Week2/DoPhucTapThuatToan/DoPhucTapThuatToan.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/EqualStacks/EqualStacks.iml" filepath="$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/EqualStacks/EqualStacks.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/FindTheMedian/FindTheMedian.iml" filepath="$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/FindTheMedian/FindTheMedian.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week11/Week11_BaiTapVeNha/Week11_BTLapTrinh/FindTheRunningMedian/FindTheRunningMedian.iml" filepath="$PROJECT_DIR$/Week11/Week11_BaiTapVeNha/Week11_BTLapTrinh/FindTheRunningMedian/FindTheRunningMedian.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/InsertionSort-Part1/InsertionSort-Part1.iml" filepath="$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/InsertionSort-Part1/InsertionSort-Part1.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/InsertionSort-Part2/InsertionSort-Part2.iml" filepath="$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/InsertionSort-Part2/InsertionSort-Part2.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/IntroToTutorialChallenges/IntroToTutorialChallenges.iml" filepath="$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/IntroToTutorialChallenges/IntroToTutorialChallenges.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapLapTrinh/IsThisABST/IsThisABST.iml" filepath="$PROJECT_DIR$/Week9/Week9_BaiTapVeNha/Week9_BaiTapLapTrinh/IsThisABST/IsThisABST.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/JavaSort/JavaSort.iml" filepath="$PROJECT_DIR$/Week4/Week4_BaiTapVeNha/Week4_BTLapTrinh/JavaSort/JavaSort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week11/Week11_BaiTapVeNha/Week11_BTLapTrinh/Missing_Number/Missing_Number.iml" filepath="$PROJECT_DIR$/Week11/Week11_BaiTapVeNha/Week11_BTLapTrinh/Missing_Number/Missing_Number.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week11/Week11_BaiTapVeNha/Week11_BTLapTrinh/Pairs/Pairs.iml" filepath="$PROJECT_DIR$/Week11/Week11_BaiTapVeNha/Week11_BTLapTrinh/Pairs/Pairs.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/QueueUsingTwoStacks/QueueUsingTwoStacks.iml" filepath="$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/QueueUsingTwoStacks/QueueUsingTwoStacks.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/QuickSort1_Partition/QuickSort1_Partition.iml" filepath="$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/QuickSort1_Partition/QuickSort1_Partition.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/QuickSort_In-place/QuickSort_In-place.iml" filepath="$PROJECT_DIR$/Week6/Week6_BaiTapVeNha/Week6_BTLapTrinh/QuickSort_In-place/QuickSort_In-place.iml" />
@@ -31,6 +34,11 @@
       <module fileurl="file://$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/SimpleTextEditor/SimpleTextEditor.iml" filepath="$PROJECT_DIR$/Week3/BaiTapVeNha/BTLapTrinh/SimpleTextEditor/SimpleTextEditor.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week3/TaiLop/TaiLop.iml" filepath="$PROJECT_DIR$/Week3/TaiLop/TaiLop.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week1/Week1.iml" filepath="$PROJECT_DIR$/Week1/Week1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week10/Week10.iml" filepath="$PROJECT_DIR$/Week10/Week10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week10/Week10_DiemDanh/Week10_DiemDanh.iml" filepath="$PROJECT_DIR$/Week10/Week10_DiemDanh/Week10_DiemDanh.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week11/Week11.iml" filepath="$PROJECT_DIR$/Week11/Week11.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week11/Week11_BaiTapVeNha/Week11_BTLapTrinh/Week11_BTLapTrinh.iml" filepath="$PROJECT_DIR$/Week11/Week11_BaiTapVeNha/Week11_BTLapTrinh/Week11_BTLapTrinh.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Week11/Week11_BaiTapVeNha/Week11_BaiTapVeNha.iml" filepath="$PROJECT_DIR$/Week11/Week11_BaiTapVeNha/Week11_BaiTapVeNha.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week2/Week2.iml" filepath="$PROJECT_DIR$/Week2/Week2.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week3/Week3.iml" filepath="$PROJECT_DIR$/Week3/Week3.iml" />
       <module fileurl="file://$PROJECT_DIR$/Week3/Week3_BTLyThuyet/Week3_BTLyThuyet.iml" filepath="$PROJECT_DIR$/Week3/Week3_BTLyThuyet/Week3_BTLyThuyet.iml" />
